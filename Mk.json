@@ -1,0 +1,10 @@
+
+{
+  "name": "My Classes",
+  "short_name": "Classes",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071827",
+  "theme_color": "#071827",
+  "icons": []
+}
