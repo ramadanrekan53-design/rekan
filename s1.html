@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071827">
+
+  <title>My Classes</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="S2.css">
+
+</head>
+<body>
+
+  <header>
+    <h1>📚 My Classes</h1>
+    <span id="status" class="pill">…</span>
+  </header>
+
+  <nav id="tabs"></nav>
+  <main id="app"></main>
+  <div id="toast"></div>
+
+  <script src="s3.js"></script>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js")
+        .then(() => console.log("App is ready!"))
+        .catch(error => console.log(error));
+    }
+  </script>
+
+</body>
+</html>
